@@ -34,7 +34,7 @@ const nextConfig: NextConfig = {
     // - Production/Vercel: proxy to the deployed backend domain.
     const defaultTarget =
       process.env.VERCEL || process.env.NODE_ENV === "production"
-        ? "https://aurawatt-backend.vercel.app"
+        ? "https://backend.aurawatt.in"
         : "http://localhost:5000";
 
     const target = normalizeApiBaseUrl(envTarget || defaultTarget);
